@@ -1,0 +1,18 @@
+# @library
+library(
+	library.name=cenity
+	library.description="zenity for cpp"
+	library.version=1.0.0
+
+	library.authors=("Rudolf Mueller")
+	library.license="MIT"
+)
+
+build(
+	build.mode=shared
+	build.compiler=g++
+	build.cflags=("-O2")
+	build.dependencies=()
+	build.include-directory="include/"
+	build.source-files=("sources/zenity.cxx")
+)
