@@ -7,7 +7,7 @@ library(
 	library.authors=("Rudolf Mueller")
 	library.license="MIT"
 
-	library.dependencies=("tool.Nzenity")
+	library.dependencies=("tool.zenity")
 )
 
 build(
