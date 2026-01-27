@@ -6,13 +6,14 @@ library(
 
 	library.authors=("Rudolf Mueller")
 	library.license="MIT"
+
+	library.dependencies=("tool.zenity")
 )
 
 build(
 	build.mode=shared
 	build.compiler=g++
 	build.cflags=("-O2")
-	build.dependencies=()
 	build.include-directory="include/"
 	build.source-files=("sources/zenity.cxx")
 )
